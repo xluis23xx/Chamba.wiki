@@ -1,4 +1,6 @@
-El boton select de servicios para solicitar servicio podría
-->contener varias opciones a usar (https://www.eulen.com/pe/administracion-publica).
+## Funcionalidades de buscar
+   El boton select para solicitar servicio podría contener varias opciones a usar tipo (https://www.eulen.com/pe/administracion-publica).
+## Funcionalidad de perfil
 Si se incluye opciones de logeo con facebook, permitir modificar cuenta a trabajador.
+## Categorización de respuesda en el foro
 Categorización de la persona mas activa a responder dudas de la comunidad.
