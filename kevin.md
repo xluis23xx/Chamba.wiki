@@ -1,4 +1,4 @@
-Ventajas de visitar "Chamba"
+## Ventajas de visitar "Chamba"
 
 - veracidad: enfocandose en los comentarios de los "chambas" y los usuarios.
 - simplicidad: interfaz amigable y solicitudes de cotizaciones sencillas y sin compromisos.
