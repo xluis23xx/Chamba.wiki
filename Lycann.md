@@ -4,3 +4,5 @@
 Si se incluye opciones de logeo con facebook, permitir modificar cuenta a trabajador.
 ## Categorización de respuesda en el foro
 Categorización de la persona mas activa a responder dudas de la comunidad.
+###  Notificaciones
+   Contar con la funcionalidad de notificaciones para determinar que tipos de alertas deseo recibir.
