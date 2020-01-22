@@ -6,3 +6,6 @@ Si se incluye opciones de logeo con facebook, permitir modificar cuenta a trabaj
 Categorización de la persona mas activa a responder dudas de la comunidad.
 ###  Notificaciones
    Contar con la funcionalidad de notificaciones para determinar que tipos de alertas deseo recibir.
+### Contacto
+   Al establecer contacto con un chamba, enviar un mensaje "que se está contactando gracias al numero
+   brindado por nuestra pagina"
