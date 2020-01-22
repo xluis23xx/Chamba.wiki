@@ -1,3 +1,5 @@
+**FUNCIONALIDADES BASICAS DE LA APLICACIÓN**
+
 * Solicitar cotización:
 1. -Seleccionar Ubicación de donde se necesita el servicio.
 2. -Seleccionar la categoria
@@ -12,3 +14,9 @@
 1. -Ver datos basicos de las personas.
 2. -Ver chambas que ofrece.
 3. -Tener una opción de contactar (Chat interno, WhastApp)
+4. -El Perfil mostrara el promedio de likes.
+
+* Calificación.
+1. -Ingresar al perfil del quien ofrece al servicio.
+2. -Ingresar al servicio.
+3. -Comentar el servicio que ofrece o el perfil y el like.
