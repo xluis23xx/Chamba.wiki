@@ -1,23 +1,25 @@
-REQUERIMIENTOS Y FUNCIONALIDADES
-•	Usuario Cliente 
-o	Requerimientos:
-	La página debe ser adaptable a todos los dispositivos.
-	La página debe tener un diseño interactivo, sencillo y fácil de comprender.
-	Las búsquedas deben ser rápidas y sin atajos.
-	Con respecto a los títulos principales deben tener una sola jerarquía, así como los textos descriptivos.
+# REQUERIMIENTOS Y FUNCIONALIDADES
+* Usuario Cliente 
+* Requerimientos:
+1. La página debe ser adaptable a todos los dispositivos.
+1. La página debe tener un diseño interactivo, sencillo y fácil de comprender.
+1. Las búsquedas deben ser rápidas y sin atajos.
+1. Con respecto a los títulos principales deben tener una sola jerarquía, así como los textos descriptivos.
 
 HISTORIA DE USUARIO
 
 1.	USUARIO: Cliente- Registro
-a.	La aplicación debe permitir registrar o acceder mediante la cuenta de Facebook , Gmail y/o generando una cuenta 
-b.	El registro puede ser para usuario o para empresa, mediante ruc, el cual debe ser validado por Sunat.
-c.	Al momento de registrarte se debe especificar si seras CHAMBEADOR o el que busca CHAMBA
-d.	Los valores ingresados para los datos del Chambeador – natural son :
-Nombres y apellidos, Sexo, edad, DNI/CE/PASAPORTE, referencias de dirección, experiencia(opcional), Imágenes(opcional).
-e.	Los valores ingresados para los datos del Chambeador – empresa son: RUC.
-f.	Al momento de acceder al perfil el usuario tiene la posibilidad de editar y/o eliminar su cuenta
-g.	El cliente al momento de registrarse su Chamba, puede hacerlo mediante múltiples oficios (seleccionando mediante un selector múltiple)
-h.	El usuario cuando este logueado puede comentar, calificar los o el oficio soliitado, asi mismo puede seleccionar un servicio como favorito.
+* a.	La aplicación debe permitir registrar o acceder mediante la cuenta de Facebook , Gmail y/o generando una cuenta 
+* b.	El registro puede ser para usuario o para empresa, mediante ruc, el cual debe ser validado por Sunat.
+* c.	Al momento de registrarte se debe especificar si seras CHAMBEADOR o el que busca CHAMBA
+* d.	Los valores ingresados para los datos del Chambeador – natural son :
+
+Nombres y apellidos, Sexo, fecha, DNI/CE/PASAPORTE, referencias de dirección, experiencia(opcional)
+* e.	Los valores ingresados para los datos del Chambeador – empresa son: 
+RUC, dni (representante) , correo, numero de referencia
+* f.	Al momento de acceder al perfil el usuario tiene la posibilidad de editar y/o eliminar su cuenta
+* g.	El cliente al momento de registrarse su Chamba, puede hacerlo mediante múltiples oficios (seleccionando mediante un selector múltiple)
+* h.	El usuario cuando este logueado puede comentar, calificar los o el oficio soliitado, asi mismo puede seleccionar un servicio como favorito.
 
 2.	Usuario: Cliente – búsqueda 
 
@@ -40,8 +42,8 @@ c.	Especificar la descripión del trabajo.
 d.	Se debe mostrar la fecha de cuando se solicita el trabajo.
 
 3.2. Recepción de la cotización:
-a.	La web debe emitir un mensaje de confinación de envio de cotización
-b.	Se debe recibir las cotizaciones de los chambeadores intersados, ya sea a nuestro o el celular de contacto, mediante un link.
+a.	La web debe emitir un mensaje de confirmación de envió de cotización
+b.	Se debe recibir las cotizaciones de los chambeadores interesados, ya sea a nuestro correo o el celular de contacto, mediante un link.
 c.	El link que llegara debe tener la opción para poder acceder al perfil del chambeador.
 d.	Al momento de visualizar el perfil del chambeador debe  mostrar 
 -	Datos básicos de las personas.
