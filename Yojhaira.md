@@ -16,7 +16,7 @@ HISTORIA DE USUARIO
 * c.	Al momento de registrarte se debe especificar si seras CHAMBEADOR o el que busca CHAMBA
 * d.	Los valores ingresados para los datos del Chambeador – natural son :
 
-Nombres y apellidos, Sexo, fecha, DNI/CE/PASAPORTE, referencias de dirección, experiencia(opcional)
+Nombres y apellidos, Genero, fecha, DNI/CE/PASAPORTE, referencias de dirección, experiencia(opcional)
 * e.	Los valores ingresados para los datos del Chambeador – empresa son: 
 RUC, dni (representante) , correo, numero de referencia
 * f.	Al momento de acceder al perfil el usuario tiene la posibilidad de editar y/o eliminar su cuenta
