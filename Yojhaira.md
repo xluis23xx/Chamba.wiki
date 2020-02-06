@@ -59,7 +59,7 @@ RUC, dni (representante) , correo, numero de referencia
 
 4.	USUARIO: Proveedor- Chamba 
 
-* a.	Si está registrado como empresa o persona natural debe mostrar el perfil detallado de los servicios que ha ofrecido y sus respectivas calificaciones.
+* a.	Si está registrado como empresa o persona natural debe mostrar el perfil detallado de los servicios que ha ofrecido o anuncios publicados, asimismo sus respectivas calificaciones.
 * b.	La aplicación debe permitir registrar los datos del proveedor y sus distintos servicios que ofrece.
 * c.	El proveedor podrá editar y/o eliminar un determinado anuncio.
 * d.	La aplicación debe permitir editar su perfil.
