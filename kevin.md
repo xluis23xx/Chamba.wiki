@@ -26,5 +26,7 @@
 - decoradores
 - vigilantes
 - conductores
-
+- niñeros
+- fumigadores
+- docentes
 
